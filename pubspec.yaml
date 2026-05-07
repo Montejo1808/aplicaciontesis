@@ -1,0 +1,48 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Mapa
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Ubicación del usuario
+  geolocator: ^13.0.2
+
+  # Búsqueda de lugares (Nominatim / OpenStreetMap)
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+fonts:
+    - family: Fredoka
+      fonts:
+        - asset: fonts/Fredoka-Regular.ttf
+        - asset: fonts/Fredoka-SemiBold.ttf
+          weight: 600
+
+    - family: BaloTammudu2
+      fonts:
+        - asset: fonts/BalooTammudu2-Regular.ttf
+        - asset: fonts/BalooTammudu2-Medium.ttf
+          weight: 500
+        - asset: fonts/BalooTammudu2-Bold.ttf
+          weight: 700
